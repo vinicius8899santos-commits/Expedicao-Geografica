@@ -28,7 +28,6 @@ expedicao-geografica/
 │   ├── game.js                navegação entre telas e regras do jogo
 │   ├── accessibility.js       LEITOR DE TELA (voz) e painel de acessibilidade
 │   ├── main.js                inicialização
-│   ├── vlibras.js             Libras (VLibras, precisa de internet)
 │   ├── data/
 │   │   ├── perguntas-pt.js    as 50 perguntas (EDITE AQUI as perguntas)
 │   │   ├── perguntas-en.js    as 50 perguntas em inglês (mesma ordem)
@@ -97,5 +96,5 @@ expedicao-geografica/
 
 - A narração depende das vozes do navegador/aparelho; sem vozes instaladas, usa a voz padrão.
 - "Pausar" e "Continuar" retomam do início da frase em que a fala parou.
-- O VLibras precisa de internet e o botão dele fica na lateral direita.
+- O VLibras (Libras) fica no fim do `index.html`, no formato oficial do manual. Precisa de internet, e o botão dele fica na lateral direita. No iPhone/iPad ele depende do navegador (todos usam o mesmo motor do Safari).
 - O salvamento é por navegador (não há conta nem nuvem).

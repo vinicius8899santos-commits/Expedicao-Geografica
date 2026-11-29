@@ -24,7 +24,7 @@
   <div id="live" class="sr-only" role="status" aria-live="polite"></div>
   <noscript>Este jogo precisa de JavaScript para funcionar.</noscript>
 
-  <!-- VLibras (Libras): marcação exigida pelo plugin; o script está em js/vlibras.js -->
+  <!-- VLibras (Libras): marcação exigida pelo plugin; o script fica no fim desta página -->
   <div vw class="enabled">
     <div vw-access-button class="active"></div>
     <div vw-plugin-wrapper>
@@ -56,6 +56,19 @@
   <script src="js/accessibility.js"></script>
   <script src="js/lupa.js"></script>
   <script src="js/main.js"></script>
-  <script src="js/vlibras.js"></script>
+
+  <!-- VLibras (Libras): formato oficial do manual do VLibras — o plugin precisa ser carregado junto com a
+       página (e não depois) para iniciar certo, principalmente no iPhone/iPad -->
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    if (window.VLibras) {
+      new window.VLibras.Widget({
+        rootPath: 'https://vlibras.gov.br/app',
+        personalization: 'https://vlibras.gov.br/config/default_logo.json',
+        avatar: 'random',
+        position: 'R',
+      });
+    }
+  </script>
 </body>
 </html>

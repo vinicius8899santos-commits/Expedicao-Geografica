@@ -8,6 +8,11 @@ SCREENS.credits = function (a) {
     "João Gabriel Lauriano da Silva",
     "Eduardo dos Santos Gonçalves"
   ];
+  var professores = [
+    "Marcos Antonio de Castro Sales",
+    "Rafael Martins Silvestre",
+    "Nodja Maria Tavares Holanda Cavalcanti Praxedes"
+  ];
   var ferramentas = ["Claude AI", "ChatGPT", "EducaTech Level Up – Ateliê"];
   function lista(l) {
     return '<ul class="cred-list">' + l.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
@@ -17,6 +22,7 @@ SCREENS.credits = function (a) {
     '<img class="logo logo-peq" src="' + IM.logo + '" alt="Expedição Geográfica: Basic Geography">' +
     '<h1 class="cred-h1" id="main-title" tabindex="-1">' + tx("CRÉDITOS", "CREDITS") + '</h1>' +
     '<div class="card cred"><h2>' + tx("DESENVOLVEDORES", "DEVELOPERS") + '</h2>' + lista(devs) + '</div>' +
+    '<div class="card cred"><h2>' + tx("PROFESSORES ORIENTADORES", "ADVISING TEACHERS") + '</h2>' + lista(professores) + '</div>' +
     '<div class="card cred"><h2>' + tx("INTELIGÊNCIA ARTIFICIAL E FERRAMENTAS UTILIZADAS", "ARTIFICIAL INTELLIGENCE AND TOOLS USED") + '</h2>' + lista(ferramentas) + '</div>' +
     '<div class="card cred"><h2>' + tx("INSTITUIÇÃO DE ENSINO", "SCHOOL") + '</h2>' +
     '<p><b>' + tx("Escola:", "School:") + '</b> Maria Ângela da Silveira Borges</p>' +
