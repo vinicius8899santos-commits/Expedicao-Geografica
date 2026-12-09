@@ -43,11 +43,9 @@ body {
 
 h1,
 h2 {
-    font-family: 'Oswald', sans-serif !important;
-    font-weight: 400 !important;
-    letter-spacing: 0;
-    margin: .2em 0;
-    text-shadow: none !important;
+   font-family: Impact,"Arial Black",sans-serif;
+   letter-spacing:.5px;
+   margin:.2em 0;
 }
 
 .bar {
