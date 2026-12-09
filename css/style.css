@@ -3,8 +3,6 @@
  * Telas pequenas/grandes: css/responsive.css
  * Foco, leitor de tela e movimento reduzido: css/accessibility.css */
 
- @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500&display=swap');
- 
 :root {
   --bg:#06141d;
   --card:rgba(7,26,38,.88);
@@ -106,8 +104,14 @@ button:focus-visible {
 }
 
 button.ans {
-    font-family: 'Oswald', sans-serif !important;
-    font-weight: 400 !important;
+  display:block;
+  width:100%;
+  background:var(--box);
+  color:var(--ink);
+  border:2px solid var(--line);
+  text-align:left;
+  font-weight:600;
+  box-shadow:none;
 }
 
 button.ans:hover {
